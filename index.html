@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Playroom — Ludo & Snakes and Ladders</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app">
+    <header><div><p class="eyebrow">FAMILY GAME NIGHT</p><h1>PLAYROOM</h1></div><div class="tabs"><button class="tab active" data-game="snakes">Snakes &amp; Ladders</button><button class="tab" data-game="ludo">Ludo</button></div></header>
+    <section class="game-shell">
+      <aside class="panel"><p class="game-kicker" id="kicker">CLASSIC RACE</p><h2 id="gameTitle">Snakes &amp; Ladders</h2><p id="rules">Roll the die, climb ladders, dodge snakes, and be the first to reach square 100.</p><div class="turn-card"><span>NOW PLAYING</span><strong id="turn">Player 1</strong></div><div class="die" id="die" aria-label="roll result">?</div><button class="roll" id="roll">ROLL THE DICE</button><p class="status" id="status">Player 1, roll to begin.</p><button class="reset" id="reset">New game</button></aside>
+      <section class="board-wrap"><div id="board" class="board snakes-board" aria-label="Game board"></div></section>
+    </section>
+    <footer>Pass-and-play for 2 people · Tap a highlighted Ludo token after rolling</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
